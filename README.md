@@ -48,4 +48,4 @@ Assignment-2/
 4. Navigate between Login and Registration pages.
 
 ## Author
-Student
+Sumit Bote
